@@ -1,6 +1,6 @@
 **Dependency Integration**
 
-PeachPaperLib is hosted via JitPack. You can easily add it to your project using Maven or Gradle. [![](https://jitpack.io/v/PeachBiscuit174/PeachPaperLib.svg)](https://jitpack.io/#PeachBiscuit174/PeachPaperLib)
+PeachLib is hosted via JitPack. You can easily add it to your project using Maven or Gradle. [![](https://jitpack.io/v/PeachBiscuit174/PeachPaperLib.svg)](https://jitpack.io/#PeachBiscuit174/PeachLib)
 
 **Maven Example:**
 
@@ -15,7 +15,7 @@ Add the repository and the dependency to your `pom.xml`:
 
 <dependency>
     <groupId>com.github.PeachBiscuit174</groupId>
-    <artifactId>PeachPaperLib</artifactId>
+    <artifactId>PeachLib</artifactId>
     <version>Tag</version>
     <scope>provided</scope>
 </dependency>
