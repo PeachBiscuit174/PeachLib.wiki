@@ -17,6 +17,7 @@ Add the repository and the dependency to your `pom.xml`:
     <groupId>com.github.PeachBiscuit174</groupId>
     <artifactId>PeachPaperLib</artifactId>
     <version>Tag</version>
+    <scope>provided</scope>
 </dependency>
 ```
 
